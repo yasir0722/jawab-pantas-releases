@@ -7,6 +7,7 @@ controllers. Up to 12 players.
 - **Teka Lukisan**: one player draws on a phone, the drawing appears on the TV, and the others guess what it is.
 - **Kira Pantas**: birds fly across the TV, or boxes show for a moment. Tap your phone once for each one you count.
 - **Kapal Perang**: battleships for two. Hide your ships on your phone, then take turns to shoot. Everyone else watches.
+- **Dam Haji**: Malaysian checkers for two. Move your pieces on your phone; the board is on the TV.
 
 Permainan keluarga untuk Android TV: imbas kod QR dengan telefon pada Wi-Fi yang sama, dan telefon jadi
 alat kawalan. Sehingga 12 pemain. Tidak perlu internet atau akaun semasa bermain, dan tidak perlu memasang
@@ -16,6 +17,7 @@ apa-apa pada telefon.
 - **Teka Lukisan**: seorang melukis di telefon, lukisan muncul di TV, dan yang lain meneka.
 - **Kira Pantas**: burung terbang di TV, atau kotak muncul sekejap. Tekan telefon sekali untuk setiap satu yang dikira.
 - **Kapal Perang**: untuk 2 orang. Sembunyikan kapal di telefon, kemudian bergilir-gilir menembak. Yang lain menonton.
+- **Dam Haji**: untuk 2 orang. Gerakkan buah di telefon, dan papan dam muncul di TV.
 
 ## Install on an Android TV
 
@@ -28,5 +30,5 @@ or later offers the update by itself.
 
 ## Release format
 
-Each release is tagged `v<versionName>-<versionCode>` (for example `v1.7-8`) and has two assets:
+Each release is tagged `v<versionName>-<versionCode>` (for example `v1.8-9`) and has two assets:
 `JawabPantas.apk`, and `JawabPantas.apk.info` with the tag, the size and the SHA-256 of the APK.
