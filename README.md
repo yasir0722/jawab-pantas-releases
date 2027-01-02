@@ -9,7 +9,7 @@ controllers. Up to 12 players.
 - **Kapal Perang**: battleships for two. Hide your ships on your phone, then take turns to shoot. Everyone else watches.
 - **Dam Haji**: Malaysian checkers for two. Move your pieces on your phone; the board is on the TV.
 - **Lukisan Hidup**: draw on your phone and the drawing comes alive on the TV. No scores, no winner; one player is enough.
-- **Raksasa Campur**: everyone secretly draws one part of a monster, and the TV joins them into one that dances. No scores, no winner.
+- **Raksasa Campur**: everyone secretly draws one part of a monster and writes one piece of its name. The TV joins them all, and the monster dances. No scores, no winner.
 
 Permainan keluarga untuk Android TV: imbas kod QR dengan telefon pada Wi-Fi yang sama, dan telefon jadi
 alat kawalan. Sehingga 12 pemain. Tidak perlu internet atau akaun semasa bermain, dan tidak perlu memasang
@@ -21,7 +21,7 @@ apa-apa pada telefon.
 - **Kapal Perang**: untuk 2 orang. Sembunyikan kapal di telefon, kemudian bergilir-gilir menembak. Yang lain menonton.
 - **Dam Haji**: untuk 2 orang. Gerakkan buah di telefon, dan papan dam muncul di TV.
 - **Lukisan Hidup**: lukis di telefon, dan lukisan itu hidup di TV. Tiada markah dan tiada pemenang; seorang pun boleh main.
-- **Raksasa Campur**: setiap orang melukis satu bahagian raksasa secara rahsia, dan TV mencantumkannya jadi raksasa yang menari. Tiada markah dan tiada pemenang.
+- **Raksasa Campur**: setiap orang melukis satu bahagian raksasa dan menulis sebahagian namanya secara rahsia. TV mencantumkan semuanya, dan raksasa itu menari. Tiada markah dan tiada pemenang.
 
 ## Install on an Android TV
 
@@ -34,5 +34,5 @@ or later offers the update by itself.
 
 ## Release format
 
-Each release is tagged `v<versionName>-<versionCode>` (for example `v1.10-11`) and has two assets:
+Each release is tagged `v<versionName>-<versionCode>` (for example `v1.11-12`) and has two assets:
 `JawabPantas.apk`, and `JawabPantas.apk.info` with the tag, the size and the SHA-256 of the APK.
